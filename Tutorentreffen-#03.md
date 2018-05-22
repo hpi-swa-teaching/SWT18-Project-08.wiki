@@ -6,5 +6,6 @@ Metacello new
   load: #ALL
 ```
 
-# Alternativer Weg die neueste Pheno-Version zu bekommen
-## Pheno-Repo im Gitbrowser klonen
+## Alternativer Weg die neueste Pheno-Version zu bekommen
+
+--> Pheno-Repo im Gitbrowser klonen
