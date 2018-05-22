@@ -5,3 +5,6 @@ Metacello new
   repository: 'github://tom95/Pheno:master/src';
   load: #ALL
 ```
+
+# Alternativer Weg die neueste Pheno-Version zu bekommen
+## Pheno-Repo im Gitbrowser klonen
