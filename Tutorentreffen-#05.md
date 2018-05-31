@@ -9,6 +9,8 @@ Schriftart auf `CodeFont` oder `defaultFixedFont` ändern
 
 Statt + bei der Add-Component die Buttons direkt anzeigen. Auf nur "Icons" ändern.
 
+`Squit Browser` Class Side `registerInWorldMenu` (&unregister!) um RichTextEditor in Squeak Menü hinzuzufügen
+
 # nicht funktionale Anforderungen festhalten !!!
  - [ ] keine externen Ressourcen verwenden (festgelegt)
     - [ ] sollte 1 Folie in Präsentation sein. Mind. 4 Stück
