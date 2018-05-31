@@ -1,6 +1,8 @@
-1. Clone RichTextEditor to your PC using an external git tool.
-2. Open GitBrowser in Squeak
-3. Add the downloaded version of RichTextEditor to your GitBrowser
-4. switch master in the left coloumn (right click --> switch)
-5. Click PULL
-6. right click the latest version --> checkout objects
+1. Open an Workspace in Squeak
+2. Type in and run
+```
+Metacello new
+  baseline: 'Pheno';
+  repository: 'github://tom95/Pheno:master/src';
+  load: #ALL
+```
