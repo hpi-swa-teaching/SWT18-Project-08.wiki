@@ -1,4 +1,4 @@
-1. Open an Workspace in Squeak
+1. Open a Workspace in Squeak
 2. Type in and run
 ```smalltalk
 Metacello new
