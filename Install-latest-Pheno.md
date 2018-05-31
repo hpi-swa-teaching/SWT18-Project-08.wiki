@@ -5,7 +5,7 @@ In theory you should be able to install Pheno by simply adding the git project t
 ```smalltalk
 Metacello new
   baseline: 'Pheno';
-  repository: 'github://tom95/Pheno:master/packages';
+  repository: 'github://tom95/Pheno:master/src';
   load: #ALL
 ```
 3. Clone [Pheno](https://github.com/tom95/Pheno) to your PC using an external git tool.
