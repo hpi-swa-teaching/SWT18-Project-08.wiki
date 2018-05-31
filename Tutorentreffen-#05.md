@@ -12,3 +12,4 @@ Statt + bei der Add-Component die Buttons direkt anzeigen. Auf nur "Icons" ände
 # nicht funktionale Anforderungen festhalten !!!
  - [ ] keine externen Ressourcen verwenden (festgelegt)
     - [ ] sollte 1 Folie in Präsentation sein. Mind. 4 Stück
+ - [ ] UI ?
