@@ -17,6 +17,6 @@ Statt + bei der Add-Component die Buttons direkt anzeigen. Auf nur "Icons" ände
 ```smalltalk
 Metacello new
   baseline: 'RichText';
-  repository: 'github://hpi-swa-teaching/SWT18-Project-08:master/src';
+  repository: 'github://hpi-swa-teaching/SWT18-Project-08:master/packages';
   load.
 ```
