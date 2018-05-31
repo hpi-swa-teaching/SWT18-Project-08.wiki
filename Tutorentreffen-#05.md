@@ -13,3 +13,10 @@ Statt + bei der Add-Component die Buttons direkt anzeigen. Auf nur "Icons" ände
  - [ ] keine externen Ressourcen verwenden (festgelegt)
     - [ ] sollte 1 Folie in Präsentation sein. Mind. 4 Stück
  - [ ] UI ?
+
+```smalltalk
+Metacello new
+  baseline: 'RichText';
+  repository: 'github://hpi-swa-teaching/SWT18-Project-08:master/src';
+  load.
+```
