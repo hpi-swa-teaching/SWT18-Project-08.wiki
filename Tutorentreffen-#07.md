@@ -12,3 +12,6 @@ Wie darstellen? In Bereiche aufspalten und einzeln vorstellen? Alles auf einmal,
 
 **Antwort:**
 ...
+
+## 3. maxWidth:
+Scheint nicht wirklich zu funktionieren. Siehe: https://github.com/hpi-swa-teaching/SWT18-Project-08/pull/65 Geht das mit Pheno so?
