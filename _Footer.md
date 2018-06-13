@@ -1,1 +1,1 @@
-..
+Team 08 | Malte Barth - Paul Udo Beneke - Katharina Blaß - Tim Hehmann - Adrian Jost
