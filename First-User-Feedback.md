@@ -1,6 +1,6 @@
 Zu Verbessern:
 1.   UI unintuitiv
-   * [ ] beim ersten Öffnen des Editors wird A4 Textfeld erwartet, wo man direkt tippen kann --> Nutzer versteht überhaupt nicht, wie er sein ersten Text schrieben kann oder Dokument öffnet --> vlt kurze Einweisung, wie Editor zu Bedienen ist 
+   * beim ersten Öffnen des Editors wird A4 Textfeld erwartet, wo man direkt tippen kann --> Nutzer versteht überhaupt nicht, wie er sein ersten Text schrieben kann oder Dokument öffnet --> vlt kurze Einweisung, wie Editor zu Bedienen ist 
    * Icons für Buttons sind unverständlich, besser wäre, wenn kurze Beschreibung an Buttons auftauchen würde beim hovern
    * sämtliche Pfeil-Buttons werden verwechselt/können nicht auseinander gehalten werden --> repräsentativere Icons wählen
    * auch andere Icons austauschen: z.B. Buch.Icon bei Text-Komponente; Mülleimer wird nicht erkannt
