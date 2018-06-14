@@ -25,3 +25,13 @@ Scheint nicht wirklich zu funktionieren. Siehe: https://github.com/hpi-swa-teach
 
 Wie zu fixen? @malte du hattest den Fehler doch auch oder? Ohne kann ich die Statistik für den Vortrag nicht machen :/
 ![image](https://user-images.githubusercontent.com/22987140/41372887-e7728ece-6f4e-11e8-983c-18afd6aed0ef.png)
+
+
+## 5. neue SwaLint Version laden!
+```smalltalk
+Metacello new
+    configuration: 'SwaLint';
+    repository: 'github://hpi-swa-teaching/SwaLint:master/packages';
+    onConflict: [:ex | ex allow];
+    load
+```
