@@ -4,14 +4,14 @@ Wir haben helper functions in den Tests, welche nicht viel machen. Diese sind ab
 ![image](https://user-images.githubusercontent.com/22987140/41319163-33cb3532-6e9b-11e8-8ffe-b4938a01070e.png)
 
 **Antwort:**
-...
+Functions werden nicht gecovered wenn Tests. Aktuell nur eine Methode nicht gecovered, evtl nicht benutzt
 
 ## 2. Klassendiagramm
 Worauf liegt der Fokus? Gesamtarchitektur, wie funktioniert es grundlegend? oder komplett bis ins letzte Details wie jedes Detail aufgebaut ist und wer mit wem kommuniziert?
 Wie darstellen? In Bereiche aufspalten und einzeln vorstellen? Alles auf einmal, dafür gröber? ...
 
 **Antwort:**
-...
+Überblick, nicht vollständig sondern verständlich.
 
 ## 3. maxWidth:
 Scheint nicht wirklich zu funktionieren. Siehe: https://github.com/hpi-swa-teaching/SWT18-Project-08/pull/65 Geht das mit Pheno so?
