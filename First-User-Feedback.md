@@ -10,6 +10,8 @@ Zu Verbessern:
    * Ändern sich die Pfeil-Buttons zum verschieben der Komponente wiede rzum Vertical-Layout, sodass Komponente nach oben/unten verschoben werden kann
    * nimmt die verbliebene Komponente nicht wieder die volle Window-Breite ein 
 5.   Bild Komponente: Bild wird nicht angezeigt/skaliert
-6.   Look&Feel: zu viele Buttongroups --> User würde sich wünschen, dass nur die Buttons derjenigen Komponente angezeigt werden, worin sich gerade der Cursor befindet, alle anderen sollen nur z.B. nur beim click in die Komponente bzw. beim hovern sichtbar werden --> damit sich alles mehr wie ein zusammengehöriges Textdokument anfühlt
+6.   Look&Feel: 
+   * zu viele Buttongroups --> User würde sich wünschen, dass nur die Buttons derjenigen Komponente angezeigt werden, worin sich gerade der Cursor befindet, alle anderen sollen nur z.B. nur beim click in die Komponente bzw. beim hovern sichtbar werden --> damit sich alles mehr wie ein zusammengehöriges Textdokument anfühlt
+   * User wünscht sich Text nicht nur per Maus, sondern auch per Tastenkombination zu markieren
 7.   zusätzliche Feature-Idee: Code in Code-Komponente wird nicht nur angezeigt, sondern wahlweise auch darin ausgeführt und Ergebnis z.B. kleiner Kreis-Morph als Bild im Dokument eingebunden
 
