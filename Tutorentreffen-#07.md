@@ -27,11 +27,11 @@ Wie zu fixen? @malte du hattest den Fehler doch auch oder? Ohne kann ich die Sta
 ![image](https://user-images.githubusercontent.com/22987140/41372887-e7728ece-6f4e-11e8-983c-18afd6aed0ef.png)
 
 
-## 5. neue SwaLint Version laden!
+## 5. neue SwaLint Version laden !
 ```smalltalk
 Metacello new
     configuration: 'SwaLint';
-    repository: 'github://hpi-swa-teaching/SwaLint:master/packages';
+    repository: 'github://hpi-swa-teaching/SwaLint:develop/packages';
     onConflict: [:ex | ex allow];
     load
 ```
