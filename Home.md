@@ -7,6 +7,7 @@ Hier ist eine Liste der Ergebnisse der Tutorentreffen zu finden
 5. [31.05.2018](https://github.com/hpi-swa-teaching/SWT18-Project-08/wiki/Tutorentreffen-%2305)
 6. [07.06.2018](https://github.com/hpi-swa-teaching/SWT18-Project-08/wiki/Tutorentreffen-%2306)
 7. [14.06.2018](https://github.com/hpi-swa-teaching/SWT18-Project-08/wiki/Tutorentreffen-%2307)
+8. [21.06.2018](https://github.com/hpi-swa-teaching/SWT18-Project-08/wiki/Tutorentreffen-%2308)
 
 # Tutorials
  - [readme](https://github.com/hpi-swa-teaching/SWT18-Project-08/blob/master/README.md)
