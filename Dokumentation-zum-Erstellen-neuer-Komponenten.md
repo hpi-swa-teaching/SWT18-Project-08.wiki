@@ -1,4 +1,4 @@
-Bei der Architektur unseres RichTextEditors haben wir darauf geachtet, besonders komponentenbasiert zu arbeiten, damit es später einfach ist, einfach neue Komponenten hinzufügen. Somit können sich Entwickler, die unseren Editor weiterentwickeln, sich einfach an diesem Leitfaden orientieren.
+Bei der Architektur unseres RichTextEditors haben wir darauf geachtet, besonders komponentenbasiert zu arbeiten, damit es später einfach ist, neue Komponenten hinzufügen. Somit können sich Entwickler, die unseren Editor weiterentwickeln, sich an diesem Leitfaden orientieren.
 Die folgende Dokumentation soll zeigen, worauf man achten muss, wenn man eine neue Komponente in unserem RichTextEditor erstellen will. 
 Als erstes muss jede neue Komponente von der RTEComponent erben.
 
@@ -27,5 +27,5 @@ exportMarkdownOn: aStream
 	aStream nextPutAll: '![](',(self filename),')'
 ```
 
-Da die neue Komponente wie zu Beginn beschrieben von RTEComponent erben soll, wird das MarkdownExport nach oben weitergeleitet.
+Da die neue Komponente wie zu Beginn beschrieben von RTEComponent erben soll, wird das MarkdownExport von oben rekursiv aufgerufen.
 ![Diagramm](https://user-images.githubusercontent.com/38948382/42042428-778d97e6-7af4-11e8-89a5-fc0d1c3f42a9.JPG)
