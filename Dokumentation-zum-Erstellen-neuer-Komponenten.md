@@ -28,3 +28,4 @@ exportMarkdownOn: aStream
 ```
 
 Da die neue Komponente wie zu Beginn beschrieben von RTEComponent erben soll, wird das MarkdownExport nach oben weitergeleitet.
+![Diagramm](https://user-images.githubusercontent.com/38948382/42042428-778d97e6-7af4-11e8-89a5-fc0d1c3f42a9.JPG)
